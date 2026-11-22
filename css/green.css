@@ -43,7 +43,7 @@
 .input-block-level {
   display: block;
   width: 100%;
-  min-height: 32px;
+  min-height: 2rem;
   -webkit-box-sizing: border-box;
   -moz-box-sizing: border-box;
   box-sizing: border-box;
@@ -54,7 +54,7 @@
 a:focus {
   outline: thin dotted #333;
   outline: thin auto #becf9c;
-  outline-offset: -2px;
+  outline-offset: -0.125rem;
 }
 a {
   color: #9db668;
@@ -66,7 +66,7 @@ a:focus {
   text-decoration: underline;
 }
 blockquote {
-  border-left: 5px solid #9db668;
+  border-left: 0.3125rem solid #9db668;
 }
 .btn-link {
   border-color: transparent;
@@ -84,7 +84,7 @@ blockquote {
 }
 .btn-primary {
   color: #fff;
-  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  text-shadow: 0 -0.0625rem 0 rgba(0, 0, 0, 0.25);
   background-color: #8da65a;
   background-image: -moz-linear-gradient(top, #9db668, #768d44);
   background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#9db668), to(#768d44));
@@ -115,7 +115,7 @@ blockquote {
 }
 .btn-info {
   color: #fff;
-  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  text-shadow: 0 -0.0625rem 0 rgba(0, 0, 0, 0.25);
   background-color: #bccd98;
   background-image: -moz-linear-gradient(top, #cad7ad, #a8be79);
   background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#cad7ad), to(#a8be79));
@@ -147,7 +147,7 @@ blockquote {
 .btn:focus {
   outline: thin dotted #333;
   outline: thin auto #becf9c;
-  outline-offset: -2px;
+  outline-offset: -0.125rem;
 }
 .btn-group.open .btn-primary.dropdown-toggle {
   background-color: #768d44;
@@ -194,10 +194,10 @@ input[type="tel"],
 input[type="color"],
 .uneditable-input {
   background-color: #fff;
-  border: 1px solid #ccc;
-  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
-  -moz-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
-  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+  border: 0.0625rem solid #ccc;
+  -webkit-box-shadow: inset 0 0.0625rem 0.0625rem rgba(0, 0, 0, 0.075);
+  -moz-box-shadow: inset 0 0.0625rem 0.0625rem rgba(0, 0, 0, 0.075);
+  box-shadow: inset 0 0.0625rem 0.0625rem rgba(0, 0, 0, 0.075);
   -webkit-transition: border linear .2s, box-shadow linear .2s;
   -moz-transition: border linear .2s, box-shadow linear .2s;
   -o-transition: border linear .2s, box-shadow linear .2s;
@@ -223,9 +223,9 @@ input[type="color"]:focus,
   outline: 0;
   outline: thin dotted \9;
   /* IE6-9 */
-  -webkit-box-shadow: 0 0 8px #becf9c;
-  -moz-box-shadow: 0 0 8px #becf9c;
-  box-shadow: 0 0 8px #becf9c;
+  -webkit-box-shadow: 0 0 0.5rem #becf9c;
+  -moz-box-shadow: 0 0 0.5rem #becf9c;
+  box-shadow: 0 0 0.5rem #becf9c;
 }
 select:focus,
 input[type="file"]:focus,
@@ -233,7 +233,7 @@ input[type="radio"]:focus,
 input[type="checkbox"]:focus {
   outline: thin dotted #333;
   outline: thin auto #becf9c;
-  outline-offset: -2px;
+  outline-offset: -0.125rem;
 }
 .navbar-link {
   color: #777;
@@ -250,11 +250,11 @@ input[type="checkbox"]:focus {
 }
 .navbar .btn-navbar {
   float: right;
-  padding: 7px 10px;
-  margin-left: 5px;
-  margin-right: 5px;
+  padding: 0.4375rem 0.625rem;
+  margin-left: 0.3125rem;
+  margin-right: 0.3125rem;
   color: #fff;
-  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  text-shadow: 0 -0.0625rem 0 rgba(0, 0, 0, 0.25);
   background-color: #819a4c;
   background-image: -moz-linear-gradient(top, #92ae57, #677c3c);
   background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#92ae57), to(#677c3c));
@@ -268,9 +268,9 @@ input[type="checkbox"]:focus {
   *background-color: #677c3c;
   /* Darken IE7 buttons by default so they stand out more given they won't have borders */
   filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
-  -webkit-box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 1px 0 rgba(255,255,255,.075);
-  -moz-box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 1px 0 rgba(255,255,255,.075);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 1px 0 rgba(255,255,255,.075);
+  -webkit-box-shadow: inset 0 0.0625rem 0 rgba(255,255,255,.1), 0 0.0625rem 0 rgba(255,255,255,.075);
+  -moz-box-shadow: inset 0 0.0625rem 0 rgba(255,255,255,.1), 0 0.0625rem 0 rgba(255,255,255,.075);
+  box-shadow: inset 0 0.0625rem 0 rgba(255,255,255,.1), 0 0.0625rem 0 rgba(255,255,255,.075);
 }
 .navbar .btn-navbar:hover,
 .navbar .btn-navbar:focus,
@@ -300,7 +300,7 @@ input[type="checkbox"]:focus {
 .nav-list > .active > a:hover,
 .nav-list > .active > a:focus {
   color: #fff;
-  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.2);
+  text-shadow: 0 -0.0625rem 0 rgba(0, 0, 0, 0.2);
   background-color: #9db668;
 }
 .nav-pills > .active > a,
@@ -312,7 +312,7 @@ input[type="checkbox"]:focus {
 .nav .dropdown-toggle .caret {
   border-top-color: #9db668;
   border-bottom-color: #9db668;
-  margin-top: 6px;
+  margin-top: 0.375rem;
 }
 .nav .dropdown-toggle:hover .caret,
 .nav .dropdown-toggle:focus .caret {
@@ -322,12 +322,12 @@ input[type="checkbox"]:focus {
 a.thumbnail:hover,
 a.thumbnail:focus {
   border-color: #9db668;
-  -webkit-box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
-  -moz-box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
-  box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
+  -webkit-box-shadow: 0 0.0625rem 0.25rem rgba(0, 105, 214, 0.25);
+  -moz-box-shadow: 0 0.0625rem 0.25rem rgba(0, 105, 214, 0.25);
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 105, 214, 0.25);
 }
 .tc-header {
-  border-top: 5px solid #9db668;
+  border-top: 0.3125rem solid #9db668;
 }
 .navbar .btn-navbar:hover,
 .navbar .btn-navbar:focus,
@@ -336,7 +336,7 @@ a.thumbnail:focus {
 .navbar .btn-navbar.disabled,
 .navbar .btn-navbar[disabled] {
   background-color: #768d44;
-  background-position: 0 -30px;
+  background-position: 0 -1.875rem;
 }
 .navbar .nav-collapse.in + .btn-toggle-nav .icon-bar,
 .tc-is-mobile.tc-sn-visible .btn-toggle-nav .icon-bar,
@@ -384,21 +384,21 @@ a + span.tc-external:after {
   color: #9db668;
 }
 table {
-  border-bottom: 5px solid rgba(157, 182, 104, 0.5);
+  border-bottom: 0.3125rem solid rgba(157, 182, 104, 0.5);
   border-collapse: collapse;
   border-spacing: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 2;
-  margin: 0 0 20px;
+  margin: 0 0 1.25rem;
   width: 100%;
 }
 th {
   font-weight: bold;
-  border-bottom: 1px solid rgba(157, 182, 104, 0.5);
+  border-bottom: 0.0625rem solid rgba(157, 182, 104, 0.5);
 }
 td {
-  border-top: 1px solid #ededed;
-  padding: 6px 10px 6px 0;
+  border-top: 0.0625rem solid #ededed;
+  padding: 0.375rem 0.625rem 0.375rem 0;
 }
 /*ICONS FOR WIDGETS*/
 .widget h3:before {
@@ -441,11 +441,11 @@ td {
   color: #9db668;
 }
 .comments-link .default-bubble:before {
-  border: solid 2px #9db668;
+  border: solid 0.125rem #9db668;
 }
 .comments-link .tc-comment-bubble {
   color: #9db668;
-  border: 2px solid #9db668;
+  border: 0.125rem solid #9db668;
 }
 .comments-link .custom-bubble-one:before {
   border-color: #9db668 rgba(0, 0, 0, 0);
@@ -470,7 +470,7 @@ footer#footer .colophon a.back-to-top {
 }
 /* GRID */
 .tc-grid-border .grid__item {
-  border-bottom: 3px solid #9db668;
+  border-bottom: 0.1875rem solid #9db668;
 }
 /* Grid icons */
 .tc-grid-icon:before {
